@@ -23,6 +23,11 @@ NEW_PHOTOS_DIR = BASE_DIR / "nouvelles_photos"
 
 st.set_page_config(
     page_title="ERP Logistique - Retours Chaussures",
+    subtitle="vous êtes la relation client. Sur cette page vous retrouvez les informations sur les retours avant qu'ils ne soit physiquement présent"
+    text="
+    - page 1: visualisez les retours en cours et repérez ceux à mettre en ligne dès maintenant ! "
+    - page 2: vérifiez les photos adressée par les clients pour reclassification manuelle
+    - page 3 : vérifier le fichier des souliers en cours de transfert"
     page_icon="👟",
     layout="wide",
 )
