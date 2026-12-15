@@ -23,11 +23,6 @@ NEW_PHOTOS_DIR = BASE_DIR / "nouvelles_photos"
 
 st.set_page_config(
     page_title="ERP Logistique - Retours Chaussures",
-    subtitle="vous êtes la relation client. Sur cette page vous retrouvez les informations sur les retours avant qu'ils ne soit physiquement présent"
-    text="
-    - page 1: visualisez les retours en cours et repérez ceux à mettre en ligne dès maintenant ! "
-    - page 2: vérifiez les photos adressée par les clients pour reclassification manuelle
-    - page 3 : vérifier le fichier des souliers en cours de transfert"
     page_icon="👟",
     layout="wide",
 )
@@ -644,6 +639,17 @@ def run_resale_score_placeholder(df: pd.DataFrame) -> pd.DataFrame:
 
 def render_dashboard(df: pd.DataFrame) -> None:
     render_header()
+
+    st.markdown(
+        """
+        Vous êtes en charge de la relation client. Sur cette page, retrouvez les
+        informations sur les retours avant leur arrivée physique.
+
+        - **Page 1 :** visualisez les retours en cours et repérez ceux à mettre en ligne dès maintenant !
+        - **Page 2 :** vérifiez les photos adressées par les clients pour une reclassification manuelle.
+        - **Page 3 :** vérifiez le fichier des chaussures en cours de transfert.
+        """
+    )
 
     search_query = st.text_input(
         "Rechercher",
