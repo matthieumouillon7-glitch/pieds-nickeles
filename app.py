@@ -434,7 +434,7 @@ def render_header() -> None:
                 <div class="welcome-icon">⌂</div>
                 <div>
                     <div class="welcome-title">Bienvenue</div>
-                    <div class="welcome-subtitle">Bonjour soyez les bienvenus sur votre interface d'ERP logistique</div>
+                    <div class="welcome-subtitle">Bonjour soyez les bienvenus sur votre interface d'ERP logistique... 3 semaines avant retour, puis délai de mise en rayon ? Même pas en rêve ! Le client photographie, et on remet illico en vente soit via le site, soit via la fripperie digitale. A vous de jouer et d'arbitrer</div>
                 </div>
             </div>
             <div class="profile-icon">●</div>
