@@ -433,8 +433,8 @@ def render_header() -> None:
             <div class="welcome">
                 <div class="welcome-icon">⌂</div>
                 <div>
-                    <div class="welcome-title">Bienvenu</div>
-                    <div class="welcome-subtitle">Bonjour et bienvenue sur votre interface d'ERP logistique</div>
+                    <div class="welcome-title">Bienvenue</div>
+                    <div class="welcome-subtitle">Bonjour soyez les bienvenus sur votre interface d'ERP logistique</div>
                 </div>
             </div>
             <div class="profile-icon">●</div>
