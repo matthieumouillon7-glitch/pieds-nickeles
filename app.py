@@ -22,7 +22,7 @@ NEW_PHOTOS_DIR = BASE_DIR / "nouvelles_photos"
 
 
 st.set_page_config(
-    page_title="ERP Logistique - Retours Chaussures",
+    page_title="ERP Logistique - Retours Chaussures... 3 semaines avant retour, puis délai de mise en rayon ? Même pas en rêve ! Le client photographie, et on remet illico en vente soit via le site, soit via la fripperie digitale. A vous de jouer et d'arbitrer",
     page_icon="👟",
     layout="wide",
 )
